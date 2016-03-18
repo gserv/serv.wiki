@@ -78,4 +78,8 @@ output
 - 结束于     
 **"[prop1$=a]"** ==>    
 > o.getProp1().endsWith("a") != -1  
+
+- 正则匹配     
+**"[prop1?=a]"** ==>    
+> Pattern.compile("a").matcher(o.getProp1())  
   
