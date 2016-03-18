@@ -2,6 +2,20 @@
 - 接口定义参考：[serv.utils.beanvali.MessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/serv/commons/beanvali/MessageValidateService.java)  
 - 默认实现参考：[serv.utils.beanvali.DefaultMessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/serv/commons/beanvali/DefaultMessageValidateService.java)  
 - 调用方法  
+```java  
+// create MessageValidateService object
+MessageValidateService valid = new DefaultMessageValidateService();
+// generator test object
+Map<String, Object> obj = new HashMap<String, Object>();
+obj.put("toUserName", "to1");
+obj.put("fromUserName", "to2");
+Map<String, Object> chi = new HashMap<String, Object>();
+chi.put("cc", "aa");
+obj.put("chi", chi);
+// do test
+boolean rs = valid.validate("[chi.cc=aa]", obj);
+System.out.println("result : " + rs);
+```
 - 实现对一个实体对象的验证服务，例如对于对象o，进行以下测试   
     - 关系运算
         - AND关系  
