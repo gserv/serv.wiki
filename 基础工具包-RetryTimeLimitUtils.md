@@ -2,7 +2,7 @@
 计数限制服务，提供限制XX时间内调用次数不能超过XX的工具  
 
 ### 方法实现  
-参考：[serv.commons.inter.RetryTimeLimitUtils](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/com/github/gserv/serv/commons/inter/RetryTimeLimitUtils.java)  
+参考：[com.github.gserv.serv.commons.inter.RetryTimeLimitUtils](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/com/github/gserv/serv/commons/inter/RetryTimeLimitUtils.java)  
 
 ### 调用方法  
 
