@@ -13,7 +13,7 @@ int limit = 10;
 // 单位时间长度，这里的10表示10分钟  
 int timeLength = 10;    
 // 单位时间单位，表示分钟，更多单位参考java.util.concurrent.TimeUnit类  
-TimeUnit unit = TimeUnit.SECONDS;   
+TimeUnit unit = TimeUnit.MINUTES;   
 
 // 每十分钟内，每个客户端（key）调用次数不能超过10次
 RetryTimeLimitUtils test = new RetryTimeLimitUtils(limit, timeLength, unit);
