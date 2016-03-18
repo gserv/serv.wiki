@@ -79,7 +79,7 @@ output
 **"[prop1$=a]"** ==>    
 > o.getProp1().endsWith("a") != -1  
 
-- 正则匹配（正则匹配支持组获取，请参考:[带有返回对象的验证](#%E5%B8%A6%E6%9C%89%E8%BF%94%E5%9B%9E%E5%AF%B9%E8%B1%A1%E7%9A%84%E9%AA%8C%E8%AF%81)）     
+- 正则匹配（_正则匹配支持组获取，请参考:[带有返回对象的验证](#%E5%B8%A6%E6%9C%89%E8%BF%94%E5%9B%9E%E5%AF%B9%E8%B1%A1%E7%9A%84%E9%AA%8C%E8%AF%81)_）     
 **"[prop1?=a]"** ==>    
 > Pattern.compile("a").matcher(o.getProp1())    
 
