@@ -2,9 +2,9 @@
 实体验证服务，支持对一个VO对象进行属性验证  
 
 ### 接口定义  
-参考：[serv.utils.beanvali.MessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/com/github/gserv/serv/commons/beanvali/MessageValidateService.java)  
+参考：[com.github.gserv.serv.utils.beanvali.MessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/com/github/gserv/serv/commons/beanvali/MessageValidateService.java)  
 ### 默认实现  
-参考：[serv.utils.beanvali.DefaultMessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/com/github/gserv/serv/commons/beanvali/DefaultMessageValidateService.java)  
+参考：[com.github.gserv.serv.utils.beanvali.DefaultMessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/com/github/gserv/serv/commons/beanvali/DefaultMessageValidateService.java)  
 ### 调用方法  
 #### 基本验证  
 ```java  
