@@ -1,4 +1,6 @@
 ## BeanValidate  
+实体验证服务，支持对一个VO对象进行属性验证  
+
 ### 接口定义  
 参考：[serv.utils.beanvali.MessageValidateService](https://github.com/gserv/serv/blob/master/serv-commons/src/main/java/serv/commons/beanvali/MessageValidateService.java)  
 ### 默认实现  
@@ -48,7 +50,7 @@ output
 > result : true  
 > {1=a}  
 
-### 实现对一个实体对象的验证服务，例如对于对象o，进行以下测试   
+### 实现对一个实体对象的验证服务，例如对于对象o，支持进行以下测试   
 #### 关系运算
 - AND关系  
 **"[prop1=a][prop2=b]"** ==>   
