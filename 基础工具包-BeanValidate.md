@@ -14,6 +14,7 @@ chi.put("cc", "aa");
 obj.put("chi", chi);
 // do test
 boolean rs = valid.validate("[chi.cc=aa]", obj);
+// output result
 System.out.println("result : " + rs);
 ```
 - 实现对一个实体对象的验证服务，例如对于对象o，进行以下测试   
