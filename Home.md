@@ -12,30 +12,11 @@
 - 浏览器推送服务支持
 
 
-## 环境依赖
+## 使用方式
 
 ### 导入serv到您的项目中
 
-- 使用Maven仓库（推荐）  
-
-1. 声明私有仓库，例如在Gradle中设置以下代码
-```
-repositories {  
-    maven { url "https://raw.githubusercontent.com/wonder-sy0618/repo/master/" }  
-    mavenCentral()  
-}   
-```
-
-2. 声明依赖，例如在Gradle添加以下代码  
-```
-dependencies {  
-    compile 'serv:core:1.1'  
-}  
-```
-
-- 直接下载jar文件  
-访问 https://github.com/wonder-sy0618/repo/tree/master/serv/core   
-获取最新版jar文件，可以收到那个导入到项目中  
+参考： [wiki/maven仓库](https://github.com/gserv/serv/wiki/maven%E4%BB%93%E5%BA%93)
 
 
 ### 项目依赖  
@@ -61,4 +42,4 @@ src / main / resources / serv / <applicationContext-serv-XXX.xml>
 ```
 <import resource="classpath:serv/applicationContext*.xml" />   
 ```
-- 根据使用的功能，在src/main/resources/serv文件夹下创建文件即可启用相应功能
+
